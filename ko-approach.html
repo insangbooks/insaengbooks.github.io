@@ -59,6 +59,12 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
+<!-- ===== PREVIEW MODE (until the January 2027 opening) =====
+     Visitors see coming-soon.html; staff open https://edupluszone.com/?preview=team7k3m once per browser.
+     TO OPEN THE SITE: delete the two lines below (the robots meta and the preview script) and publish again. -->
+<meta name="robots" content="noindex, follow">
+<script>(function(){var K="pz-preview",q=location.search,ok=/[?&]preview=team7k3m(&|#|$)/.test(q);try{if(ok)localStorage.setItem(K,"1");else if(/[?&]preview=off(&|#|$)/.test(q))localStorage.removeItem(K);else ok=localStorage.getItem(K)==="1"}catch(e){}if(!ok){document.documentElement.style.visibility="hidden";location.replace("/coming-soon.html")}})();</script>
+<!-- ===== END PREVIEW MODE ===== -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&amp;family=Noto+Sans+KR:wght@400;500;700;800;900&amp;display=swap">
 <!-- Google Analytics: Measurement ID G-94BTH13ZJ6 (edupluszone.com) -->
