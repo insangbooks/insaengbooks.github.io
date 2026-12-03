@@ -1508,3 +1508,5 @@ html.pzl-lock{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.pzl-box{animation:none}}
 .hx2-play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.92);color:#375CE5;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(30,42,90,.25)}
 .hx2-play svg{width:26px;height:26px;margin-left:3px}
+.pzd-link{display:block;padding:18px 6px;border-bottom:1px solid #D4D9E3;font-size:19px;font-weight:800;color:#1E2A5A!important;text-decoration:none!important}
+.pzd-link:hover{color:#375CE5!important}

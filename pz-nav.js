@@ -13,8 +13,7 @@
         { key: "method", label: "The Method", href: "approach.html", pages: ["approach.html"], items: [
           { t: "Coordinate Plane of Consciousness", d: "Plus · Minus Zones", h: "approach.html#plane" },
           { t: "Three Solutions", d: "Higher Growth · Higher Rapport · 3-Step", h: "approach.html#higher-growth" },
-          { t: "3-Step Questioning Method", d: "The three questions, step by step", h: "approach.html#questioning" },
-          { t: "Try It: Talk with Cheolsu", d: "", h: "try.html" } ] },
+          { t: "3-Step Questioning Method", d: "The three questions, step by step", h: "approach.html#questioning" } ] },
         { key: "cases", label: "Classroom Cases", href: "stories.html", pages: ["stories.html"], items: [
           { t: "Student Videos", d: "Short real-case videos", h: "stories.html#videos" },
           { t: "How Students Changed", d: "Value-centered character education", h: "stories.html#growth" },
@@ -39,8 +38,7 @@
         { key: "method", label: "교육 방법", href: "ko-approach.html", pages: ["ko-approach.html"], items: [
           { t: "의식의 좌표평면", d: "플러스·마이너스 존", h: "ko-approach.html#plane" },
           { t: "세 가지 해법", d: "하이어 그로스 · 하이어 라포 · 3단계 질문법", h: "ko-approach.html#higher-growth" },
-          { t: "하이어라포 3단계 질문법", d: "세 가지 질문, 단계별로", h: "ko-approach.html#questioning" },
-          { t: "철수 대화 체험", d: "", h: "ko-try.html" } ] },
+          { t: "하이어라포 3단계 질문법", d: "세 가지 질문, 단계별로", h: "ko-approach.html#questioning" } ] },
         { key: "cases", label: "현장 사례", href: "ko-stories.html", pages: ["ko-stories.html"], items: [
           { t: "학생 변화 영상", d: "짧은 실제 사례 영상", h: "ko-stories.html#videos" },
           { t: "학생들의 변화", d: "가치중심 인성교육이 만든 변화", h: "ko-stories.html#growth" },
@@ -114,19 +112,19 @@
         "</nav>" +
         '<div class="pzn-right">' +
           '<a class="pzn-lang" href="' + otherLangUrl() + '" lang="' + M.other.lang + '" hreflang="' + M.other.lang + '">' + M.other.label + "</a>" +
-          '<a class="pzn-cta" href="' + M.cta.href + '" data-lab>' + esc(M.cta.title) + "</a>" +
           '<button type="button" class="pzn-burger" aria-expanded="false" aria-controls="pzn-drawer" aria-label="' + M.ui.menu + '"><span></span><span></span><span></span></button>' +
         "</div>" +
       "</div>" +
       '<div class="pzn-panel" id="pzn-panel" hidden><div class="pzn-cols">' + columns("pzn-col") +
         "</div></div>" +
       '<div class="pzn-drawer" id="pzn-drawer" hidden>' +
-        '<a class="pzd-cta" href="' + M.cta.href + '" data-lab><span><b>' + esc(M.cta.title) + "</b><small>" + esc(M.cta.sub) + "</small></span>" + ARROW + "</a>" +
         M.groups.map(function (g) {
           return '<div class="pzd-g' + (g.key === ACT ? " open" : "") + '"><button type="button" aria-expanded="' + (g.key === ACT) + '">' + esc(g.label) + '<i aria-hidden="true"></i></button><ul>' +
             '<li><a href="' + g.href + '">' + esc(g.label) + (L === "ko" ? " 전체 보기" : " — overview") + "</a></li>" +
             g.items.filter(live).map(function (it) { return '<li><a href="' + it.h + '"' + (it.dl ? ' download="PLUSZONE-Edusolution-Brochure.pdf"' : '') + '>' + esc(it.t) + "</a></li>"; }).join("") + "</ul></div>";
         }).join("") +
+        '<a class="pzd-link" href="' + M.tryl.h + '">' + esc(M.tryl.label) + '</a>' +
+        '<a class="pzd-link" href="' + M.trn.h + '">' + esc(M.trn.label) + '</a>' +
         (live(M.expo) ? '<div class="pzd-expo"><b>' + esc(M.expo.t) + "</b><span>" + esc(M.expo.d) + "</span></div>" : "") +
         '<div class="pzd-foot"><a href="' + otherLangUrl() + '" lang="' + M.other.lang + '">' + M.other.label + '</a><a href="mailto:info@edupluszone.com">info@edupluszone.com</a></div>' +
       "</div>";
