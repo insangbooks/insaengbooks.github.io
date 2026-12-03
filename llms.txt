@@ -16,6 +16,7 @@ Key ideas:
 - [Classroom Cases](https://edupluszone.com/stories.html): student guidance videos, how students changed, classroom dialogues, teacher voices (all student names are pseudonyms)
 - [The Book](https://edupluszone.com/book.html): A Teacher's Guide to the Art of Character Education — Higher Rapport (Insaeng Books, 314 pages)
 - [Meet the Authors](https://edupluszone.com/about.html): Kim Kyeong-Hyi and Kim Hye-Jin
+- [Teacher Training](https://edupluszone.com/training.html): core course (May–June 2027, 15 sessions, 6 online + 1 in person), 3-day advanced course, teacher voices; training participants get the 3-Step Questioning Lab
 - [Contact](https://edupluszone.com/contact.html): teacher training, consulting, partnerships, bulk book orders — info@edupluszone.com
 - [Try It: Talk with Cheolsu](https://edupluszone.com/try.html): a short video and a three-step multiple-choice experience comparing common teacher replies with the model dialogue from the book (no AI, no sign-up)
 - [Brochure (PDF, English)](https://edupluszone.com/PLUSZONE-Edusolution-Brochure.pdf)
@@ -27,9 +28,10 @@ Key ideas:
 - [현장 사례](https://edupluszone.com/ko-stories.html): 학생 지도 영상, 학생들의 변화, 교실 대화, 교사 후기
 - [책 소개](https://edupluszone.com/ko-book.html): 『인성 교육, 참! 잘하는 교사』 (인생북스)
 - [저자 소개](https://edupluszone.com/ko-about.html): 김경희, 김혜진
+- [연수 안내](https://edupluszone.com/ko-training.html): 정규 연수(2027년 5~6월, 15차시), 2박 3일 심화 연수, 연수 후기, 3단계 질문 연습실(연수 참여 교사 전용)
 - [문의하기](https://edupluszone.com/ko-contact.html)
 
 ## Optional
 
-- [HIGHER RAPPORT 3-Step Questioning Lab](https://pluszone-edusolution.app/?lang=en): free web app to practise the three questions with classroom situation cards and AI feedback, including practice conversations with parents (about 3 minutes, no sign-up; English and Korean)
+- HIGHER RAPPORT 3-Step Questioning Lab: a web app for practicing the three questions with AI feedback, including conversations with parents. Available to teachers taking part in PLUSZONE teacher training (see https://edupluszone.com/training.html).
 - [YouTube channel](https://www.youtube.com/@pluszoneedu)

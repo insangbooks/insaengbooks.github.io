@@ -1486,3 +1486,25 @@ html[lang^="en"] .pzn-right{gap:8px}
 html[lang^="en"] .pzn-g,html[lang^="en"] .pzn-dl{padding-left:9px!important;padding-right:9px!important}
 @media (max-width:1440px){html[lang^="en"] .pzn-g,html[lang^="en"] .pzn-dl{font-size:15.5px!important}}
 @media (max-width:1160px){html[lang^="en"] .pzn-g,html[lang^="en"] .pzn-dl{font-size:14.5px!important;padding-left:7px!important;padding-right:7px!important}html[lang^="en"] .pzn-brand span{font-size:18px}}
+/* 3-Step Questioning Lab notice (training participants only) */
+html.pzl-lock{overflow:hidden}
+.pzl{position:fixed;inset:0;z-index:3000;display:none;align-items:center;justify-content:center;padding:20px}
+.pzl.on{display:flex}
+.pzl-bg{position:absolute;inset:0;background:rgba(30,42,90,.45)}
+.pzl-box{position:relative;width:100%;max-width:460px;background:#FFFFFF;border-radius:20px;padding:30px 28px 26px;box-shadow:0 24px 60px rgba(30,42,90,.28);text-align:center;word-break:keep-all;animation:pzlIn .25s ease}
+@keyframes pzlIn{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.pzl-ico{display:inline-flex;width:44px;height:44px;border-radius:50%;background:#EEF2FD;color:#375CE5;font:800 22px/44px Georgia,serif;justify-content:center;margin-bottom:10px}
+.pzl-box h2{margin:0 0 10px;font-size:21px;font-weight:800;color:#1E2A5A;border:0;padding:0}
+.pzl-box p{margin:0 0 20px;font-size:16px;line-height:1.75;color:#4A4F5C}
+.pzl-acts{display:grid;gap:8px}
+.pzl-a,.pzl-b{display:flex;align-items:center;justify-content:center;height:48px;border-radius:12px;font-weight:800;font-size:15.5px;text-decoration:none!important}
+.pzl-a{background:#375CE5;color:#FFFFFF!important}
+.pzl-a:hover{background:#2945BE}
+.pzl-b{background:#FFFFFF;color:#375CE5!important;border:1.5px solid #C9D6FF}
+.pzl-b:hover{background:#EEF2FD}
+.pzl-x{position:absolute;right:12px;top:10px;width:36px;height:36px;border:0;border-radius:10px;background:transparent;color:#5C6273;font-size:24px;line-height:1;cursor:pointer}
+.pzl-x:hover{background:#F3F5F9}
+.pzl a:focus-visible,.pzl-x:focus-visible{outline:3px solid #7D95EE;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.pzl-box{animation:none}}
+.hx2-play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.92);color:#375CE5;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(30,42,90,.25)}
+.hx2-play svg{width:26px;height:26px;margin-left:3px}

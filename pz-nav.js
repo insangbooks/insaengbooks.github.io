@@ -7,7 +7,8 @@
     en: {
       home: "index.html",
       other: { label: "한국어", lang: "ko" },
-      cta: { title: "3-Step Questioning Lab", tag: "Free", sub: "About 3 min · no sign-up", href: "https://pluszone-edusolution.app/?lang=en" },
+      cta: { title: "3-Step Questioning Lab", tag: "For training participants", sub: "For training participants", href: "training.html#lab" },
+      lab: { h: "HIGHER RAPPORT 3-Step Questioning Lab", p: "The 3-Step Questioning Lab is available to teachers taking part in PLUSZONE teacher training. Please contact us for training dates and how to join.", a: "Ask about training", ah: "contact.html", b: "Try the Cheolsu dialogue", bh: "try.html", x: "Close" },
       groups: [
         { key: "method", label: "The Method", href: "approach.html", pages: ["approach.html"], items: [
           { t: "Coordinate Plane of Consciousness", d: "Plus · Minus Zones", h: "approach.html#plane" },
@@ -17,8 +18,7 @@
         { key: "cases", label: "Classroom Cases", href: "stories.html", pages: ["stories.html"], items: [
           { t: "Student Videos", d: "Short real-case videos", h: "stories.html#videos" },
           { t: "How Students Changed", d: "Value-centered character education", h: "stories.html#growth" },
-          { t: "Classroom Dialogues", d: "Teacher–student conversations", h: "stories.html#dialogues" },
-          { t: "Teacher Voices", d: "After our teacher training", h: "stories.html#voices" } ] },
+          { t: "Classroom Dialogues", d: "Teacher–student conversations", h: "stories.html#dialogues" } ] },
         { key: "book", label: "Book & Authors", href: "book.html", pages: ["book.html", "about.html", "shop.html"], items: [
           { t: "About the Book", d: "Overview, contents, who it’s for", h: "book.html" },
           { t: "Meet the Authors", d: "Two teachers, 34 + 22 years", h: "about.html" },
@@ -26,13 +26,15 @@
       ],
       expo: { t: "EDUCATION KOREA 2027", d: "Jan. 27–29 · COEX Halls A & B, Seoul", h: "partners.html#expo", until: "2027-01-30T00:00:00+09:00", go: "Visit our booth →", d2: "Jan. 27–29, 2027 · COEX Halls A & B, Seoul" },
       tryl: { label: "Try It", h: "try.html" },
+      trn: { label: "Training", h: "training.html" },
       bro: { label: "Brochure", t: "Brochure (PDF)", d: "Download · English, 2 pages" },
       ui: { menu: "Menu", close: "Close menu", nav: "Main menu" }
     },
     ko: {
       home: "korean.html",
       other: { label: "English", lang: "en" },
-      cta: { title: "3단계 질문 연습실", tag: "무료", sub: "약 3분 · 가입 없이", href: "https://pluszone-edusolution.app/?lang=ko" },
+      cta: { title: "3단계 질문 연습실", tag: "연수 참여 선생님 전용", sub: "연수 참여 선생님 전용", href: "ko-training.html#lab" },
+      lab: { h: "3단계 질문 연습실", p: "3단계 질문 연습실은 플러스존 교사 연수에 참여하시는 선생님께서 활용하실 수 있습니다. 연수 일정과 참여 방법은 문의해 주세요.", a: "연수 문의하기", ah: "ko-contact.html", b: "철수 대화 체험하기", bh: "ko-try.html", x: "닫기" },
       groups: [
         { key: "method", label: "교육 방법", href: "ko-approach.html", pages: ["ko-approach.html"], items: [
           { t: "의식의 좌표평면", d: "플러스·마이너스 존", h: "ko-approach.html#plane" },
@@ -42,8 +44,7 @@
         { key: "cases", label: "현장 사례", href: "ko-stories.html", pages: ["ko-stories.html"], items: [
           { t: "학생 변화 영상", d: "짧은 실제 사례 영상", h: "ko-stories.html#videos" },
           { t: "학생들의 변화", d: "가치중심 인성교육이 만든 변화", h: "ko-stories.html#growth" },
-          { t: "교실 대화", d: "교사와 학생의 생생한 대화", h: "ko-stories.html#dialogues" },
-          { t: "교사 후기", d: "교사 연수 참여 후기", h: "ko-stories.html#voices" } ] },
+          { t: "교실 대화", d: "교사와 학생의 생생한 대화", h: "ko-stories.html#dialogues" } ] },
         { key: "book", label: "책·저자", href: "ko-book.html", pages: ["ko-book.html", "ko-about.html"], items: [
           { t: "책 소개", d: "내용 · 목차 · 이런 분께 권합니다", h: "ko-book.html" },
           { t: "저자 소개", d: "현장 교사 두 사람, 34년 + 22년", h: "ko-about.html" },
@@ -51,6 +52,7 @@
       ],
       expo: { t: "2027 대한민국 교육박람회", d: "1월 27~29일 · 서울 코엑스 A·B홀", h: "ko-partners.html#expo", until: "2027-01-30T00:00:00+09:00", go: "부스 안내 →", d2: "2027년 1월 27~29일 · 서울 코엑스 A·B홀" },
       tryl: { label: "체험하기", h: "ko-try.html" },
+      trn: { label: "연수 안내", h: "ko-training.html" },
       bro: { label: "브로슈어", t: "브로슈어 (영문 PDF)", d: "다운로드 · 영문 2쪽" },
       ui: { menu: "메뉴", close: "메뉴 닫기", nav: "주 메뉴" }
     }
@@ -108,18 +110,18 @@
             return '<button type="button" class="pzn-g' + (g.key === ACT ? " is-cur" : "") + '" data-key="' + g.key + '" aria-expanded="false" aria-controls="pzn-panel">' + esc(g.label) + CARET + "</button>";
           }).join("") +
           '<a class="pzn-dl pzn-try' + (page === M.tryl.h ? ' on" aria-current="page' : '') + '" href="' + M.tryl.h + '">' + esc(M.tryl.label) + '</a>' +
-          '<a class="pzn-dl"' + BROA + '>' + esc(M.bro.label) + '<svg class="dl" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>' +
+          '<a class="pzn-dl pzn-try' + (page === M.trn.h ? ' on" aria-current="page' : '') + '" href="' + M.trn.h + '">' + esc(M.trn.label) + '</a>' +
         "</nav>" +
         '<div class="pzn-right">' +
           '<a class="pzn-lang" href="' + otherLangUrl() + '" lang="' + M.other.lang + '" hreflang="' + M.other.lang + '">' + M.other.label + "</a>" +
-          '<a class="pzn-cta" href="' + M.cta.href + '">' + esc(M.cta.title) + ' <span>· ' + esc(M.cta.tag) + "</span></a>" +
+          '<a class="pzn-cta" href="' + M.cta.href + '" data-lab>' + esc(M.cta.title) + "</a>" +
           '<button type="button" class="pzn-burger" aria-expanded="false" aria-controls="pzn-drawer" aria-label="' + M.ui.menu + '"><span></span><span></span><span></span></button>' +
         "</div>" +
       "</div>" +
       '<div class="pzn-panel" id="pzn-panel" hidden><div class="pzn-cols">' + columns("pzn-col") +
         "</div></div>" +
       '<div class="pzn-drawer" id="pzn-drawer" hidden>' +
-        '<a class="pzd-cta" href="' + M.cta.href + '"><span><b>' + esc(M.cta.title) + "</b><small>" + esc(M.cta.tag) + " · " + esc(M.cta.sub) + "</small></span>" + ARROW + "</a>" +
+        '<a class="pzd-cta" href="' + M.cta.href + '" data-lab><span><b>' + esc(M.cta.title) + "</b><small>" + esc(M.cta.sub) + "</small></span>" + ARROW + "</a>" +
         M.groups.map(function (g) {
           return '<div class="pzd-g' + (g.key === ACT ? " open" : "") + '"><button type="button" aria-expanded="' + (g.key === ACT) + '">' + esc(g.label) + '<i aria-hidden="true"></i></button><ul>' +
             '<li><a href="' + g.href + '">' + esc(g.label) + (L === "ko" ? " 전체 보기" : " — overview") + "</a></li>" +
@@ -147,7 +149,36 @@
       document.body.insertBefore(top, head);
     }
     // the HIGHER RAPPORT 3-Step Questioning Lab web app opens in its own tab
-    Array.prototype.forEach.call(document.querySelectorAll('a[href^="https://pluszone-edusolution.app"]'), function (a) { a.target = "_blank"; a.rel = "noopener"; });
+    // 3-Step Questioning Lab: no link to the app; show a notice for training participants
+    (function () {
+      var dlg = null, last = null;
+      function close() { if (!dlg) return; dlg.classList.remove("on"); document.documentElement.classList.remove("pzl-lock"); if (last) try { last.focus(); } catch (e) {} }
+      function open(from) {
+        last = from;
+        if (!dlg) {
+          var T = M.lab;
+          dlg = document.createElement("div");
+          dlg.className = "pzl";
+          dlg.innerHTML = '<div class="pzl-bg" data-x></div><div class="pzl-box" role="dialog" aria-modal="true" aria-labelledby="pzl-h">' +
+            '<button type="button" class="pzl-x" data-x aria-label="' + esc(T.x) + '">×</button>' +
+            '<span class="pzl-ico" aria-hidden="true">i</span><h2 id="pzl-h">' + esc(T.h) + '</h2><p>' + esc(T.p) + '</p>' +
+            '<div class="pzl-acts"><a class="pzl-a" href="' + T.ah + '">' + esc(T.a) + ' →</a><a class="pzl-b" href="' + T.bh + '">' + esc(T.b) + '</a></div></div>';
+          document.body.appendChild(dlg);
+          dlg.addEventListener("click", function (e) { if (e.target.hasAttribute("data-x")) close(); });
+          document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+        }
+        dlg.classList.add("on"); document.documentElement.classList.add("pzl-lock");
+        setTimeout(function () { var f = dlg.querySelector(".pzl-a"); if (f) f.focus(); }, 30);
+      }
+      document.addEventListener("click", function (e) {
+        var a = e.target.closest && e.target.closest('a[data-lab]');
+        if (!a) return;
+        e.preventDefault();
+        var to = (L === "ko" ? "ko-training.html" : "training.html") + "#lab";
+        if (page === to.split("#")[0]) { if (location.hash === "#lab") window.dispatchEvent(new HashChangeEvent("hashchange")); location.hash = "lab"; var bg = document.querySelector(".pzn-burger"); if (bg && bg.getAttribute("aria-expanded") === "true") bg.click(); }
+        else location.href = to;
+      });
+    })();
     html.classList.add("pz-nav-ready");
 
     // mark current item
@@ -222,7 +253,7 @@
       sm.className = "pzs";
       sm.setAttribute("aria-label", L === "ko" ? "사이트맵" : "Site map");
       sm.innerHTML = '<div class="pzs-in">' + columns("pzs-col") +
-        '<div class="pzs-col pzs-cta"><a class="pzm-h" href="' + M.cta.href + '" target="_blank" rel="noopener">' + esc(M.cta.title) + "</a><ul><li><a href=\"" + M.cta.href + "\" target=\"_blank\" rel=\"noopener\"><b class=\"tt\">" + esc(M.cta.sub) + "</b></a></li>" +
+        '<div class="pzs-col pzs-cta"><a class="pzm-h" href="' + M.cta.href + '" data-lab>' + esc(M.cta.title) + "</a><ul><li><a href=\"" + M.cta.href + "\" data-lab><b class=\"tt\">" + esc(M.cta.sub) + "</b></a></li>" +
         '</ul></div>' +
         '<div class="pzs-col pzs-lng"><span class="pzm-h">' + (L === "ko" ? "언어" : "Language") + '</span><ul><li><a class="pzs-lang" href="' + otherLangUrl() + '" lang="' + M.other.lang + '">' + M.other.label + '</a></li></ul></div></div>';
       var root = foot.tagName === "FOOTER" ? foot : foot.parentNode;
