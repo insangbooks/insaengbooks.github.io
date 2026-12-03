@@ -85,7 +85,7 @@
     return M.groups.map(function (g) {
       return '<div class="' + cls + '" data-col="' + g.key + '"><a class="pzm-h" href="' + g.href + '">' + esc(g.label) + "</a><ul>" +
         g.items.filter(live).map(function (it) {
-          return '<li><a href="' + it.h + '"' + (it.dl ? ' download="PLUSZONE-Edusolution-Brochure.pdf"' : '') + '><b class="tt">' + esc(it.t) + '</b><span class="ds">' + esc(it.d) + "</span></a></li>";
+          return '<li><a href="' + it.h + '"' + (it.dl ? ' download="PLUSZONE-Edusolution-Brochure.pdf"' : '') + '><b class="tt">' + esc(it.t) + "</b></a></li>";
         }).join("") + "</ul></div>";
     }).join("");
   }
