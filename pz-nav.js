@@ -12,7 +12,8 @@
         { key: "method", label: "The Method", href: "approach.html", pages: ["approach.html"], items: [
           { t: "Coordinate Plane of Consciousness", d: "Plus · Minus Zones", h: "approach.html#plane" },
           { t: "Three Solutions", d: "Higher Growth · Higher Rapport · 3-Step", h: "approach.html#higher-growth" },
-          { t: "3-Step Questioning Method", d: "The three questions, step by step", h: "approach.html#questioning" } ] },
+          { t: "3-Step Questioning Method", d: "The three questions, step by step", h: "approach.html#questioning" },
+          { t: "Try It: Talk with Cheolsu", d: "", h: "try.html" } ] },
         { key: "cases", label: "Classroom Cases", href: "stories.html", pages: ["stories.html"], items: [
           { t: "Student Videos", d: "Short real-case videos", h: "stories.html#videos" },
           { t: "How Students Changed", d: "Value-centered character education", h: "stories.html#growth" },
@@ -24,6 +25,7 @@
           { t: "Where to Buy", d: "Amazon · Korean bookstores", h: "book.html#buy" } ] }
       ],
       expo: { t: "EDUCATION KOREA 2027", d: "Jan. 27–29 · COEX Halls A & B, Seoul", h: "partners.html#expo", until: "2027-01-30T00:00:00+09:00", go: "Visit our booth →", d2: "Jan. 27–29, 2027 · COEX Halls A & B, Seoul" },
+      tryl: { label: "Try It", h: "try.html" },
       bro: { label: "Brochure", t: "Brochure (PDF)", d: "Download · English, 2 pages" },
       ui: { menu: "Menu", close: "Close menu", nav: "Main menu" }
     },
@@ -35,7 +37,8 @@
         { key: "method", label: "교육 방법", href: "ko-approach.html", pages: ["ko-approach.html"], items: [
           { t: "의식의 좌표평면", d: "플러스·마이너스 존", h: "ko-approach.html#plane" },
           { t: "세 가지 해법", d: "하이어 그로스 · 하이어 라포 · 3단계 질문법", h: "ko-approach.html#higher-growth" },
-          { t: "하이어라포 3단계 질문법", d: "세 가지 질문, 단계별로", h: "ko-approach.html#questioning" } ] },
+          { t: "하이어라포 3단계 질문법", d: "세 가지 질문, 단계별로", h: "ko-approach.html#questioning" },
+          { t: "철수 대화 체험", d: "", h: "ko-try.html" } ] },
         { key: "cases", label: "현장 사례", href: "ko-stories.html", pages: ["ko-stories.html"], items: [
           { t: "학생 변화 영상", d: "짧은 실제 사례 영상", h: "ko-stories.html#videos" },
           { t: "학생들의 변화", d: "가치중심 인성교육이 만든 변화", h: "ko-stories.html#growth" },
@@ -47,6 +50,7 @@
           { t: "구매처", d: "교보문고 · 예스24 · 알라딘 · 아마존", h: "ko-book.html#buy" } ] }
       ],
       expo: { t: "2027 대한민국 교육박람회", d: "1월 27~29일 · 서울 코엑스 A·B홀", h: "ko-partners.html#expo", until: "2027-01-30T00:00:00+09:00", go: "부스 안내 →", d2: "2027년 1월 27~29일 · 서울 코엑스 A·B홀" },
+      tryl: { label: "체험하기", h: "ko-try.html" },
       bro: { label: "브로슈어", t: "브로슈어 (영문 PDF)", d: "다운로드 · 영문 2쪽" },
       ui: { menu: "메뉴", close: "메뉴 닫기", nav: "주 메뉴" }
     }
@@ -103,6 +107,7 @@
           M.groups.map(function (g) {
             return '<button type="button" class="pzn-g' + (g.key === ACT ? " is-cur" : "") + '" data-key="' + g.key + '" aria-expanded="false" aria-controls="pzn-panel">' + esc(g.label) + CARET + "</button>";
           }).join("") +
+          '<a class="pzn-dl pzn-try' + (page === M.tryl.h ? ' on" aria-current="page' : '') + '" href="' + M.tryl.h + '">' + esc(M.tryl.label) + '</a>' +
           '<a class="pzn-dl"' + BROA + '>' + esc(M.bro.label) + '<svg class="dl" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>' +
         "</nav>" +
         '<div class="pzn-right">' +
@@ -177,7 +182,7 @@
     });
     if (hoverOK) {
       head.querySelector(".pzn-groups").addEventListener("mouseleave", later);
-      head.querySelector(".pzn-dl").addEventListener("mouseenter", closePanel);
+      head.querySelectorAll(".pzn-dl").forEach(function (x) { x.addEventListener("mouseenter", closePanel); });
       panel.addEventListener("mouseenter", function () { clearTimeout(timer); });
       panel.addEventListener("mouseleave", later);
       panel.querySelectorAll(".pzn-col").forEach(function (c) {

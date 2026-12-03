@@ -1475,3 +1475,14 @@ html.js-phi .phi:not(.on) .phi-node text{opacity:0}
 @media (max-width:900px){.phi{padding:44px 0 36px}}
 /* mega menu: titles only (no grey descriptions) */
 .pzm-col li a{padding-top:9px;padding-bottom:9px}
+/* top menu: Try It link */
+.pzn-try{position:relative}
+.pzn-try.on{color:#375CE5!important}
+.pzn-try.on::after{content:"";position:absolute;left:14px;right:14px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#375CE5}
+/* English header is longer: tighten so the Try It link fits */
+html[lang^="en"] .pzn-dl .dl{display:none}
+html[lang^="en"] .pzn-bar{gap:10px}
+html[lang^="en"] .pzn-right{gap:8px}
+html[lang^="en"] .pzn-g,html[lang^="en"] .pzn-dl{padding-left:9px!important;padding-right:9px!important}
+@media (max-width:1440px){html[lang^="en"] .pzn-g,html[lang^="en"] .pzn-dl{font-size:15.5px!important}}
+@media (max-width:1160px){html[lang^="en"] .pzn-g,html[lang^="en"] .pzn-dl{font-size:14.5px!important;padding-left:7px!important;padding-right:7px!important}html[lang^="en"] .pzn-brand span{font-size:18px}}
