@@ -33,5 +33,5 @@ Key ideas:
 
 ## Optional
 
-- HIGHER RAPPORT 3-Step Questioning Lab: a web app for practicing the three questions with AI feedback, including conversations with parents. Available to teachers taking part in PLUSZONE teacher training (see https://edupluszone.com/training.html).
+- HIGHER RAPPORT 3-Step Questioning Lab: a web app for practicing the three questions with AI feedback, including conversations with parents. Available to teachers taking part in PLUSZONE teacher training, who sign in with the email registered at the training (see https://edupluszone.com/training.html#lab).
 - [YouTube channel](https://www.youtube.com/@pluszoneedu)
