@@ -1,4 +1,4 @@
-/* PLUSZONE Education — site menu (four groups + 3S Practice Room button) and footer sitemap.
+/* PLUSZONE Education — site menu (four groups + HIGHER RAPPORT 3-Step Questioning Lab button) and footer sitemap.
    One menu definition per language. Korean pages (lang="ko") get the Korean menu.
    Quarto's own navbar stays in the HTML as a fallback and is hidden once this script runs.
    To change a menu item, edit MENU below. Items with "until" disappear automatically after that date. */
@@ -7,12 +7,12 @@
     en: {
       home: "index.html",
       other: { label: "한국어", lang: "ko" },
-      cta: { title: "3S Practice Room", tag: "Free", sub: "About 3 min · no sign-up", href: "https://pluszone-edusolution.app/?lang=en" },
+      cta: { title: "3-Step Questioning Lab", tag: "Free", sub: "About 3 min · no sign-up", href: "https://pluszone-edusolution.app/?lang=en" },
       groups: [
         { key: "method", label: "The Method", href: "approach.html", pages: ["approach.html"], items: [
-          { t: "Coordinate Plane of Consciousness", d: "Plus · Zero · Minus Zones", h: "approach.html#plane" },
-          { t: "Three Solutions", d: "Higher Growth · Higher Rapport · 3S", h: "approach.html#higher-growth" },
-          { t: "3S Questioning Method", d: "The three questions, step by step", h: "approach.html#questioning" } ] },
+          { t: "Coordinate Plane of Consciousness", d: "Plus · Minus Zones", h: "approach.html#plane" },
+          { t: "Three Solutions", d: "Higher Growth · Higher Rapport · 3-Step", h: "approach.html#higher-growth" },
+          { t: "3-Step Questioning Method", d: "The three questions, step by step", h: "approach.html#questioning" } ] },
         { key: "cases", label: "Classroom Cases", href: "stories.html", pages: ["stories.html"], items: [
           { t: "Student Videos", d: "Short real-case videos", h: "stories.html#videos" },
           { t: "How Students Changed", d: "Value-centered character education", h: "stories.html#growth" },
@@ -30,12 +30,12 @@
     ko: {
       home: "korean.html",
       other: { label: "English", lang: "en" },
-      cta: { title: "3S 연습실", tag: "무료", sub: "약 3분 · 가입 없이", href: "https://pluszone-edusolution.app/?lang=ko" },
+      cta: { title: "3단계 질문 연습실", tag: "무료", sub: "약 3분 · 가입 없이", href: "https://pluszone-edusolution.app/?lang=ko" },
       groups: [
         { key: "method", label: "교육 방법", href: "ko-approach.html", pages: ["ko-approach.html"], items: [
-          { t: "의식의 좌표평면", d: "플러스·제로·마이너스 존", h: "ko-approach.html#plane" },
-          { t: "세 가지 해법", d: "하이어 그로스 · 하이어 라포 · 3S", h: "ko-approach.html#higher-growth" },
-          { t: "3S 질문법", d: "세 가지 질문, 단계별로", h: "ko-approach.html#questioning" } ] },
+          { t: "의식의 좌표평면", d: "플러스·마이너스 존", h: "ko-approach.html#plane" },
+          { t: "세 가지 해법", d: "하이어 그로스 · 하이어 라포 · 3단계 질문법", h: "ko-approach.html#higher-growth" },
+          { t: "하이어라포 3단계 질문법", d: "세 가지 질문, 단계별로", h: "ko-approach.html#questioning" } ] },
         { key: "cases", label: "현장 사례", href: "ko-stories.html", pages: ["ko-stories.html"], items: [
           { t: "학생 변화 영상", d: "짧은 실제 사례 영상", h: "ko-stories.html#videos" },
           { t: "학생들의 변화", d: "가치중심 인성교육이 만든 변화", h: "ko-stories.html#growth" },
@@ -98,7 +98,7 @@
     head.setAttribute("lang", L);
     head.innerHTML =
       '<div class="pzn-bar">' +
-        '<a class="pzn-brand" href="' + M.home + '" aria-label="PLUSZONE Education — ' + (L === "ko" ? "홈" : "Home") + '"><i aria-hidden="true">+</i><span><b>PLUSZONE</b> Education</span></a>' +
+        '<a class="pzn-brand" href="' + M.home + '" aria-label="PLUSZONE Education — ' + (L === "ko" ? "홈" : "Home") + '"><img class="pzn-logo" src="logo-mark.png" alt="" width="30" height="30"><span><b>PLUSZONE</b> Education</span></a>' +
         '<nav class="pzn-groups" aria-label="' + M.ui.nav + '">' +
           M.groups.map(function (g) {
             return '<button type="button" class="pzn-g' + (g.key === ACT ? " is-cur" : "") + '" data-key="' + g.key + '" aria-expanded="false" aria-controls="pzn-panel">' + esc(g.label) + CARET + "</button>";
@@ -141,7 +141,7 @@
       top.innerHTML = "<b>" + esc(M.expo.t) + '</b><span class="d">' + esc(M.expo.d2) + "</span>";
       document.body.insertBefore(top, head);
     }
-    // the 3S Practice Room web app opens in its own tab
+    // the HIGHER RAPPORT 3-Step Questioning Lab web app opens in its own tab
     Array.prototype.forEach.call(document.querySelectorAll('a[href^="https://pluszone-edusolution.app"]'), function (a) { a.target = "_blank"; a.rel = "noopener"; });
     html.classList.add("pz-nav-ready");
 

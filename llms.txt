@@ -4,15 +4,15 @@
 
 Key ideas:
 
-- **Coordinate plane of consciousness**: the x-axis is action driven by good thoughts, the y-axis is consciousness grown through those actions. Every choice moves consciousness into the Plus (+) Zone (growth), the Zero (0) Zone (no change, +1−1=0) or the Minus (−) Zone (decline).
-- Plus, Zero and Minus are not labels for a child or for feelings; they are standards for reflecting on thoughts and choices in the moment.
-- **Three solutions**: Higher Growth (reflect on each choice and turn Minus into Plus), Higher Rapport (a sustainable relationship of mutual growth that turns feedback and relationship crises into learning), and the 3S (3-Step) Questioning Method.
-- **3S Questioning Method**: S1 Self-Reflection — "Why did I think and act that way?"; S2 Setting Plus (+) Standards — "Are my thoughts and actions Plus or Minus?"; S3 Standards into Action — "So, what should I do now, and how?"
+- **Coordinate plane of consciousness**: the x-axis is action driven by good thoughts, the y-axis is consciousness grown through those actions. Every choice moves consciousness up into the Plus (+) Zone (growth) or down into the Minus (−) Zone (decline).
+- Plus and Minus are not labels for a child or for feelings; they are standards for reflecting on thoughts and choices in the moment.
+- **Three solutions**: Higher Growth (reflect on each choice and turn Minus into Plus), Higher Rapport (a sustainable relationship of mutual growth that turns feedback and relationship crises into learning), and the 3-Step Questioning Method.
+- **3-Step Questioning Method**: Step 1 Reflection — "Why did I think and act that way?"; Step 2 Plus (+) Standards — "Are my thoughts and words Plus or Minus?"; Step 3 Standards into Action — "So, what should I do from now on, and how?"
 
 ## English pages
 
 - [Home](https://edupluszone.com/): overview, the coordinate plane, three solutions, student videos, teacher voices
-- [The Method](https://edupluszone.com/approach.html): coordinate plane of consciousness, Higher Growth, Higher Rapport, 3S Questioning Method
+- [The Method](https://edupluszone.com/approach.html): coordinate plane of consciousness, Higher Growth, Higher Rapport, 3-Step Questioning Method
 - [Classroom Cases](https://edupluszone.com/stories.html): student guidance videos, how students changed, classroom dialogues, teacher voices (all student names are pseudonyms)
 - [The Book](https://edupluszone.com/book.html): A Teacher's Guide to the Art of Character Education — Higher Rapport (Insaeng Books, 314 pages)
 - [Meet the Authors](https://edupluszone.com/about.html): Kim Kyeong-Hyi and Kim Hye-Jin
@@ -22,7 +22,7 @@ Key ideas:
 ## Korean pages (한국어)
 
 - [홈](https://edupluszone.com/korean.html)
-- [교육 방법](https://edupluszone.com/ko-approach.html): 의식의 좌표평면, 하이어 그로스, 하이어 라포, 3S 질문법
+- [교육 방법](https://edupluszone.com/ko-approach.html): 의식의 좌표평면, 하이어 그로스, 하이어 라포, 3단계 질문법
 - [현장 사례](https://edupluszone.com/ko-stories.html): 학생 지도 영상, 학생들의 변화, 교실 대화, 교사 후기
 - [책 소개](https://edupluszone.com/ko-book.html): 『인성 교육, 참! 잘하는 교사』 (인생북스)
 - [저자 소개](https://edupluszone.com/ko-about.html): 김경희, 김혜진
@@ -30,5 +30,5 @@ Key ideas:
 
 ## Optional
 
-- [3S Practice Room](https://pluszone-edusolution.app/?lang=en): free web app to practise the three questions with classroom situation cards and AI feedback, including practice conversations with parents (about 3 minutes, no sign-up; English and Korean)
+- [HIGHER RAPPORT 3-Step Questioning Lab](https://pluszone-edusolution.app/?lang=en): free web app to practise the three questions with classroom situation cards and AI feedback, including practice conversations with parents (about 3 minutes, no sign-up; English and Korean)
 - [YouTube channel](https://www.youtube.com/@pluszoneedu)

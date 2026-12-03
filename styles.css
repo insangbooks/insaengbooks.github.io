@@ -968,7 +968,7 @@ a.fz-btn[href$="practice.html"]:hover,a.buy-btn[href$="practice.html"]:hover,.pr
 .pl2 .pl-text{grid-area:t}.pl2 .pl-fig{grid-area:f;margin:0!important}.pl2 .pl-formula{grid-area:m;align-self:stretch;display:flex;align-items:center;margin:0!important;font-size:17px;line-height:1.7}.pl2 .pl-zones{grid-area:z;align-self:stretch;margin:0}.pl2 .zone-note.wide{grid-area:n;margin:0!important}
 .pl2 .pl-text p{font-size:18.5px!important;line-height:1.85!important}
 .pl2 .pl-text p b{color:var(--nv);font-weight:900}
-.pl2 .pl-zones{display:grid!important;grid-template-columns:repeat(3,1fr)}
+.pl2 .pl-zones{display:grid!important;grid-template-columns:repeat(2,1fr)}
 .pl2 .pl-zones .fz-zone{height:100%}
 .lc .lc-bar{margin-top:4px}
 /* zones: lift on hover like a light switch */
@@ -1395,3 +1395,81 @@ html.clr2 .pl2 .pl-zones .fz-zone:not(.plus):not(.minus){background:#F3F5F9!impo
 /* when the motto cannot fit on one line, break right after "and" / "하고," */
 @media (max-width:979.98px){html[lang^="en"] .hx2-band h1 em{display:block}}
 @media (max-width:739.98px){html[lang^="ko"] .hx2-band h1 em{display:block}}
+
+/* ===== 2026-12: purple logo mark + three-line tagline ===== */
+.pzn-logo{width:30px;height:30px;flex:none;display:block}
+.pzf-brand{display:inline-flex;align-items:center;gap:8px;margin-right:6px;vertical-align:middle}
+.pzf-brand img{width:22px;height:22px;display:block}
+.pzf-brand b{color:#1E2A5A;font-weight:800;letter-spacing:.3px}
+.hx2-tag3{margin:10px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 10px;font-size:15.5px;color:#1E2A5A}
+.hx2-tag3 span{display:inline-flex;align-items:center;padding:5px 14px;border-radius:999px;background:#FFFFFF;border:1px solid #E4E1F8;white-space:nowrap}
+.hx2-tag3 b{font-weight:800;color:#3E14AE;margin:0 .25em}
+html[lang^="ko"] .hx2-tag3 b{margin:0 .3em 0 0}
+@media (max-width:560px){.hx2-tag3{font-size:13.5px;gap:5px 6px}.hx2-tag3 span{padding:4px 10px}}
+@media (max-width:560px){.hx2-tag3{display:block;font-size:13.5px;line-height:1.7}.hx2-tag3 span{display:inline;padding:0;border:0;background:none;white-space:nowrap}.hx2-tag3 span:not(:last-child)::after{content:"·";margin:0 .45em 0 .35em;color:#A7AEC0;font-weight:400}}
+
+/* ===== 2026-12: Plus / Minus only (Zero Zone removed) ===== */
+.plane-lead{max-width:760px;margin:0 0 26px}
+.plane-lead p{font-size:17px;line-height:1.85;color:#4A4F5C}
+.plane.pz2{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:32px;align-items:center}
+.plane.pz2 .plus-graph{margin:0;max-width:none}
+.zc2{display:grid;gap:16px}
+.zc{border-radius:18px;padding:22px 26px 24px}
+.zc.plus{background:#EEF2FD}
+.zc.minus{background:#FBEFED}
+.zc .zh{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:800;color:#1E2A5A;margin-bottom:10px}
+.zc .zi{width:32px;height:32px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#FFFFFF;font-size:22px;font-weight:800;line-height:1;flex:none}
+.zc.plus .zi{background:#375CE5}
+.zc.minus .zi{background:#D9655A}
+.zc p{margin:0;font-size:16.5px;line-height:1.85;color:#4A4F5C;word-break:keep-all}
+@media (max-width:900px){.plane.pz2{grid-template-columns:1fr;gap:22px}}
+/* 2026-12: step badges read "STEP 1/2/3" (brochure) */
+.fz-step .n{width:auto!important;min-width:66px;height:30px!important;padding:0 11px;border-radius:999px!important;font-size:12.5px!important;letter-spacing:.3px;white-space:nowrap;align-self:flex-start;margin-top:2px}
+.dm-seq li b{white-space:nowrap}
+
+/* ===== 2026-12: PLUSZONE PHILOSOPHY (circle diagram) ===== */
+.phi{background:linear-gradient(180deg,#F5F7FE 0%,#EEF2FD 100%);padding:84px 0 72px;overflow:hidden}
+.phi-in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.phi-eb{display:inline-block;font-size:13px;font-weight:800;letter-spacing:3px;color:#375CE5}
+.phi-txt h2{margin:12px 0 16px;font-size:clamp(30px,3.4vw,44px);line-height:1.25;font-weight:800;color:#1E2A5A;letter-spacing:-.8px;word-break:keep-all;border:0;padding:0}
+.phi-txt h2 em{font-style:normal;color:#375CE5}
+.phi-txt p{margin:0 0 12px;max-width:440px;font-size:17px;line-height:1.8;color:#4A4F5C;word-break:keep-all}
+.phi-txt small{font-size:14px;color:#5C6273}
+.phi-fig{max-width:600px;width:100%;justify-self:center}
+.phi-svg{display:block;width:100%;height:auto;overflow:visible}
+.phi-ring{fill:none;stroke:#7D95EE;stroke-width:4;stroke-dasharray:1;stroke-dashoffset:0}
+.phi-spoke{stroke:#7D95EE;stroke-width:4;stroke-dasharray:1;stroke-dashoffset:0}
+.phi-core circle{fill:#375CE5}
+.phi-core{transform-origin:320px 300px}
+.phi-dot{fill:#FFFFFF;stroke:#7D95EE;stroke-width:4;transition:stroke .25s ease,fill .25s ease}
+.phi-ico{color:#2945BE}
+.phi-sm{font-size:19px;fill:#5C6273}
+.phi-bg{font-size:25px;font-weight:800;fill:#1E2A5A}
+.phi-node{cursor:pointer}
+.phi-node:hover .phi-dot,.phi-node:focus-visible .phi-dot{fill:#EEF2FD;stroke:#375CE5}
+.phi-node:hover .phi-bg{fill:#375CE5}
+.phi-node:focus{outline:none}
+.phi-node:focus-visible .phi-dot{stroke-width:6}
+.phi-pop{transform-box:fill-box;transform-origin:center}
+/* reveal animation (only when JS runs) */
+html.js-phi .phi:not(.on) .phi-ring,html.js-phi .phi:not(.on) .phi-spoke{stroke-dashoffset:1}
+html.js-phi .phi:not(.on) .phi-core{transform:scale(.6);opacity:0}
+html.js-phi .phi:not(.on) .phi-pop{transform:scale(.4);opacity:0}
+html.js-phi .phi:not(.on) .phi-node text{opacity:0}
+.phi .phi-ring{transition:stroke-dashoffset 1.3s ease .2s}
+.phi .phi-spoke{transition:stroke-dashoffset .6s ease 1.1s}
+.phi .phi-core{transition:transform .6s cubic-bezier(.3,1.5,.5,1),opacity .4s ease}
+.phi .phi-pop{transition:transform .55s cubic-bezier(.3,1.5,.5,1),opacity .35s ease}
+.phi .phi-node text{transition:opacity .5s ease}
+.phi .n1 .phi-pop,.phi .n1 text{transition-delay:1.4s}
+.phi .n2 .phi-pop,.phi .n2 text{transition-delay:1.6s}
+.phi .n3 .phi-pop,.phi .n3 text{transition-delay:1.8s}
+@media (max-width:900px){.phi{padding:56px 0 48px}.phi-in{grid-template-columns:1fr;gap:18px}.phi-txt{text-align:center}.phi-txt p{margin-left:auto;margin-right:auto}}
+@media (prefers-reduced-motion:reduce){.phi .phi-ring,.phi .phi-spoke,.phi .phi-core,.phi .phi-pop,.phi .phi-node text{transition:none}}
+.phi-node,.phi-node:hover,.phi-node text{text-decoration:none!important}
+.phi-svg a{text-decoration:none!important}
+.phi-txt h1{margin:12px 0 16px;font-size:clamp(30px,3.4vw,44px);line-height:1.25;font-weight:800;color:#1E2A5A;letter-spacing:-.8px;word-break:keep-all;border:0;padding:0}
+.phi-txt h1 em{font-style:normal;color:#375CE5}
+.phi{padding-top:64px}
+.phi{padding:84px 0 56px}
+@media (max-width:900px){.phi{padding:44px 0 36px}}
