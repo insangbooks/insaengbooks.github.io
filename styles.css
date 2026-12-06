@@ -1510,3 +1510,13 @@ html.pzl-lock{overflow:hidden}
 .hx2-play svg{width:26px;height:26px;margin-left:3px}
 .pzd-link{display:block;padding:18px 6px;border-bottom:1px solid #D4D9E3;font-size:19px;font-weight:800;color:#1E2A5A!important;text-decoration:none!important}
 .pzd-link:hover{color:#375CE5!important}
+
+/* menu: five groups (Try It and Training are dropdown groups too) */
+.pzn-cols{max-width:1000px;grid-template-columns:repeat(5,auto);justify-content:space-between;gap:4px;padding:24px 26px 26px}
+.pzn-col li a{padding:8px 12px}
+.pzs-in{grid-template-columns:repeat(5,1fr) auto}
+@media (max-width:1120px){.pzs-in{grid-template-columns:1fr 1fr}}
+.pzn-col .pzm-h{white-space:nowrap}
+.pzn[lang="en"] .pzn-cols{max-width:1100px}
+.pzn[lang="en"] .pzn-col li a .tt{white-space:nowrap}
+.pzn[lang="en"] .pzn-col[data-col="method"] li a .tt{white-space:normal;max-width:210px}

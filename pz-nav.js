@@ -1,4 +1,4 @@
-/* PLUSZONE Education — site menu (four groups + HIGHER RAPPORT 3-Step Questioning Lab button) and footer sitemap.
+/* PLUSZONE Education — site menu (five groups) and footer sitemap.
    One menu definition per language. Korean pages (lang="ko") get the Korean menu.
    Quarto's own navbar stays in the HTML as a fallback and is hidden once this script runs.
    To change a menu item, edit MENU below. Items with "until" disappear automatically after that date. */
@@ -21,7 +21,15 @@
         { key: "book", label: "Book & Authors", href: "book.html", pages: ["book.html", "about.html", "shop.html"], items: [
           { t: "About the Book", d: "Overview, contents, who it’s for", h: "book.html" },
           { t: "Meet the Authors", d: "Two teachers, 34 + 22 years", h: "about.html" },
-          { t: "Where to Buy", d: "Amazon · Korean bookstores", h: "book.html#buy" } ] }
+          { t: "Where to Buy", d: "Amazon · Korean bookstores", h: "book.html#buy" } ] },
+        { key: "try", label: "Try It", href: "try.html", pages: ["try.html"], items: [
+          { t: "Cheolsu Dialogue Video", h: "try.html" },
+          { t: "Try the 3 Steps", h: "try.html#tr-app" } ] },
+        { key: "training", label: "Training", href: "training.html", pages: ["training.html"], items: [
+          { t: "Core Course", h: "training.html#course1" },
+          { t: "Advanced Course", h: "training.html#course2" },
+          { t: "3-Step Questioning Lab", h: "training.html#lab" },
+          { t: "Teacher Voices", h: "training.html#voices" } ] }
       ],
       expo: { t: "EDUCATION KOREA 2027", d: "Jan. 27–29 · COEX Halls A & B, Seoul", h: "partners.html#expo", until: "2027-01-30T00:00:00+09:00", go: "Visit our booth →", d2: "Jan. 27–29, 2027 · COEX Halls A & B, Seoul" },
       tryl: { label: "Try It", h: "try.html" },
@@ -46,7 +54,15 @@
         { key: "book", label: "책·저자", href: "ko-book.html", pages: ["ko-book.html", "ko-about.html"], items: [
           { t: "책 소개", d: "내용 · 목차 · 이런 분께 권합니다", h: "ko-book.html" },
           { t: "저자 소개", d: "현장 교사 두 사람, 34년 + 22년", h: "ko-about.html" },
-          { t: "구매처", d: "교보문고 · 예스24 · 알라딘 · 아마존", h: "ko-book.html#buy" } ] }
+          { t: "구매처", d: "교보문고 · 예스24 · 알라딘 · 아마존", h: "ko-book.html#buy" } ] },
+        { key: "try", label: "체험하기", href: "ko-try.html", pages: ["ko-try.html"], items: [
+          { t: "철수 대화 영상", h: "ko-try.html" },
+          { t: "3단계 질문 체험", h: "ko-try.html#tr-app" } ] },
+        { key: "training", label: "연수 안내", href: "ko-training.html", pages: ["ko-training.html"], items: [
+          { t: "정규 연수", h: "ko-training.html#course1" },
+          { t: "심화 연수", h: "ko-training.html#course2" },
+          { t: "3단계 질문 연습실", h: "ko-training.html#lab" },
+          { t: "연수 후기", h: "ko-training.html#voices" } ] }
       ],
       expo: { t: "2027 대한민국 교육박람회", d: "1월 27~29일 · 서울 코엑스 A·B홀", h: "ko-partners.html#expo", until: "2027-01-30T00:00:00+09:00", go: "부스 안내 →", d2: "2027년 1월 27~29일 · 서울 코엑스 A·B홀" },
       tryl: { label: "체험하기", h: "ko-try.html" },
@@ -107,8 +123,6 @@
           M.groups.map(function (g) {
             return '<button type="button" class="pzn-g' + (g.key === ACT ? " is-cur" : "") + '" data-key="' + g.key + '" aria-expanded="false" aria-controls="pzn-panel">' + esc(g.label) + CARET + "</button>";
           }).join("") +
-          '<a class="pzn-dl pzn-try' + (page === M.tryl.h ? ' on" aria-current="page' : '') + '" href="' + M.tryl.h + '">' + esc(M.tryl.label) + '</a>' +
-          '<a class="pzn-dl pzn-try' + (page === M.trn.h ? ' on" aria-current="page' : '') + '" href="' + M.trn.h + '">' + esc(M.trn.label) + '</a>' +
         "</nav>" +
         '<div class="pzn-right">' +
           '<a class="pzn-lang" href="' + otherLangUrl() + '" lang="' + M.other.lang + '" hreflang="' + M.other.lang + '">' + M.other.label + "</a>" +
@@ -123,8 +137,6 @@
             '<li><a href="' + g.href + '">' + esc(g.label) + (L === "ko" ? " 전체 보기" : " — overview") + "</a></li>" +
             g.items.filter(live).map(function (it) { return '<li><a href="' + it.h + '"' + (it.dl ? ' download="PLUSZONE-Edusolution-Brochure.pdf"' : '') + '>' + esc(it.t) + "</a></li>"; }).join("") + "</ul></div>";
         }).join("") +
-        '<a class="pzd-link" href="' + M.tryl.h + '">' + esc(M.tryl.label) + '</a>' +
-        '<a class="pzd-link" href="' + M.trn.h + '">' + esc(M.trn.label) + '</a>' +
         (live(M.expo) ? '<div class="pzd-expo"><b>' + esc(M.expo.t) + "</b><span>" + esc(M.expo.d) + "</span></div>" : "") +
         '<div class="pzd-foot"><a href="' + otherLangUrl() + '" lang="' + M.other.lang + '">' + M.other.label + '</a><a href="mailto:info@edupluszone.com">info@edupluszone.com</a></div>' +
       "</div>";
@@ -220,6 +232,7 @@
     }
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") { closePanel(); closeDrawer(); } });
     document.addEventListener("click", function (e) { if (!head.contains(e.target)) closePanel(); });
+    panel.addEventListener("click", function (e) { if (e.target.closest("a")) closePanel(); });
     panel.addEventListener("focusout", function (e) { if (!head.contains(e.relatedTarget)) closePanel(); });
 
     // mobile drawer
@@ -251,8 +264,6 @@
       sm.className = "pzs";
       sm.setAttribute("aria-label", L === "ko" ? "사이트맵" : "Site map");
       sm.innerHTML = '<div class="pzs-in">' + columns("pzs-col") +
-        '<div class="pzs-col pzs-cta"><a class="pzm-h" href="' + M.cta.href + '" data-lab>' + esc(M.cta.title) + "</a><ul><li><a href=\"" + M.cta.href + "\" data-lab><b class=\"tt\">" + esc(M.cta.sub) + "</b></a></li>" +
-        '</ul></div>' +
         '<div class="pzs-col pzs-lng"><span class="pzm-h">' + (L === "ko" ? "언어" : "Language") + '</span><ul><li><a class="pzs-lang" href="' + otherLangUrl() + '" lang="' + M.other.lang + '">' + M.other.label + '</a></li></ul></div></div>';
       var root = foot.tagName === "FOOTER" ? foot : foot.parentNode;
       root.parentNode.insertBefore(sm, root);
