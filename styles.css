@@ -1520,3 +1520,20 @@ html.pzl-lock{overflow:hidden}
 .pzn[lang="en"] .pzn-cols{max-width:1100px}
 .pzn[lang="en"] .pzn-col li a .tt{white-space:nowrap}
 .pzn[lang="en"] .pzn-col[data-col="method"] li a .tt{white-space:normal;max-width:210px}
+
+/* PLUSZONE PHILOSOPHY — plus-connected pills (approach pages) */
+.phx{padding:64px 0 56px;background:linear-gradient(180deg,#F5F7FE,#EEF2FD)}
+.phx-in{text-align:center}
+.phx-eb{display:inline-block;font-size:13px;font-weight:800;letter-spacing:3px;color:#375CE5}
+.phx h1{margin:10px 0 36px;font-size:clamp(28px,3.6vw,44px);font-weight:800;color:#1E2A5A;letter-spacing:-.8px;line-height:1.25;border:0;padding:0;word-break:keep-all}
+.phx h1 em{font-style:normal;color:#375CE5}
+.phx-row{display:flex;align-items:center;justify-content:center;gap:18px}
+.phx-pill{min-width:220px;padding:20px 28px;border-radius:999px;background:#fff;border:2px solid #C9D6FF;text-decoration:none;transition:border-color .2s,transform .2s}
+.phx-pill:hover,.phx-pill:focus-visible{border-color:#375CE5;transform:translateY(-2px)}
+.phx-pill small{display:block;font-size:15px;font-weight:600;color:#5C6273;letter-spacing:.5px}
+.phx-pill b{display:block;margin-top:4px;font-size:clamp(20px,2.2vw,26px);font-weight:800;color:#1E2A5A;letter-spacing:-.4px;white-space:nowrap}
+.phx-op{flex:none;width:40px;height:40px;border-radius:50%;background:#375CE5;color:#fff;font-size:26px;font-weight:800;line-height:38px;text-align:center}
+@media (max-width:860px){.phx-row{flex-direction:column;gap:12px}.phx-pill{width:100%;max-width:340px}.phx-op{width:34px;height:34px;font-size:22px;line-height:32px}}
+section.phx#philosophy{padding:60px 0 56px!important}
+.phx h1 em{white-space:nowrap}
+@media (max-width:860px){.phx-pill{padding:14px 24px}}

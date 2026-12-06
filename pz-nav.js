@@ -59,8 +59,8 @@
           { t: "철수 대화 영상", h: "ko-try.html" },
           { t: "3단계 질문 체험", h: "ko-try.html#tr-app" } ] },
         { key: "training", label: "연수 안내", href: "ko-training.html", pages: ["ko-training.html"], items: [
-          { t: "정규 연수", h: "ko-training.html#course1" },
-          { t: "심화 연수", h: "ko-training.html#course2" },
+          { t: "직무연수", h: "ko-training.html#course1" },
+          { t: "자율연수", h: "ko-training.html#course2" },
           { t: "3단계 질문 연습실", h: "ko-training.html#lab" },
           { t: "연수 후기", h: "ko-training.html#voices" } ] }
       ],
