@@ -20,7 +20,7 @@
           { t: "Classroom Dialogues", d: "Teacher–student conversations", h: "stories.html#dialogues" } ] },
         { key: "book", label: "Book & Authors", href: "book.html", pages: ["book.html", "about.html", "shop.html"], items: [
           { t: "About the Book", d: "Overview, contents, who it’s for", h: "book.html" },
-          { t: "Meet the Authors", d: "Two teachers, 34 + 22 years", h: "about.html" },
+          { t: "Meet the Authors", d: "Two teachers, 35 + 23 years", h: "about.html" },
           { t: "Where to Buy", d: "Amazon · Korean bookstores", h: "book.html#buy" } ] },
         { key: "try", label: "Try It", href: "try.html", pages: ["try.html"], items: [
           { t: "Cheolsu Dialogue Video", h: "try.html" },
@@ -53,7 +53,7 @@
           { t: "교실 대화", d: "교사와 학생의 생생한 대화", h: "ko-stories.html#dialogues" } ] },
         { key: "book", label: "책·저자", href: "ko-book.html", pages: ["ko-book.html", "ko-about.html"], items: [
           { t: "책 소개", d: "내용 · 목차 · 이런 분께 권합니다", h: "ko-book.html" },
-          { t: "저자 소개", d: "현장 교사 두 사람, 34년 + 22년", h: "ko-about.html" },
+          { t: "저자 소개", d: "현장 교사 두 사람, 35년 + 23년", h: "ko-about.html" },
           { t: "구매처", d: "교보문고 · 예스24 · 알라딘 · 아마존", h: "ko-book.html#buy" } ] },
         { key: "try", label: "체험하기", href: "ko-try.html", pages: ["ko-try.html"], items: [
           { t: "철수 대화 영상", h: "ko-try.html" },
