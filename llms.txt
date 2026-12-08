@@ -16,7 +16,7 @@ Key ideas:
 - [Classroom Cases](https://edupluszone.com/stories.html): student guidance videos, how students changed, classroom dialogues, teacher voices (all student names are pseudonyms)
 - [The Book](https://edupluszone.com/book.html): A Teacher's Guide to the Art of Character Education — Higher Rapport (Insaeng Books, 314 pages)
 - [Meet the Authors](https://edupluszone.com/about.html): Kim Kyeong-Hyi and Kim Hye-Jin
-- [Teacher Training](https://edupluszone.com/training.html): core course (May–June 2027, 15 sessions, 6 online + 1 in person), 3-day advanced course, teacher voices; training participants get the 3-Step Questioning Lab
+- [Teacher Training](https://edupluszone.com/training.html): core course (May–June 2027, 15 sessions, 6 online + 1 in person), 3-day advanced course, instructors (Kim Kyeong-Hyi, Kim Jaesook, Kim Hye-Jin), teacher voices; core-course registration opens in April 2027; training participants get the 3-Step Questioning Lab
 - [Contact](https://edupluszone.com/contact.html): teacher training, consulting, bulk book orders — info@edupluszone.com
 - [Try It: Talk with Cheolsu](https://edupluszone.com/try.html): a short video and a three-step multiple-choice experience comparing common teacher replies with the model dialogue from the book (no AI, no sign-up)
 - [Brochure (PDF, English)](https://edupluszone.com/PLUSZONE-Edusolution-Brochure.pdf)
@@ -26,12 +26,13 @@ Key ideas:
 - [홈](https://edupluszone.com/korean.html)
 - [교육 방법](https://edupluszone.com/ko-approach.html): 의식의 좌표평면, 하이어 그로스, 하이어 라포, 3단계 질문법
 - [현장 사례](https://edupluszone.com/ko-stories.html): 학생 지도 영상, 학생들의 변화, 교실 대화, 교사 후기
-- [책 소개](https://edupluszone.com/ko-book.html): 『인성 교육, 참! 잘하는 교사』 (인생북스)
+- [책 소개](https://edupluszone.com/ko-book.html): 『인성교육, 참! 잘하는 교사』 (인생북스)
 - [저자 소개](https://edupluszone.com/ko-about.html): 김경희, 김혜진
-- [연수 안내](https://edupluszone.com/ko-training.html): 직무연수(2027년 5~6월, 15차시), 2박 3일 자율연수, 연수 후기, 3단계 질문 연습실(연수 참여 교사 전용)
+- [연수 안내](https://edupluszone.com/ko-training.html): 직무연수(2027년 5~6월, 15차시), 2박 3일 자율연수(심화연수), 강사 소개(김경희·김재숙·김혜진), 연수 후기, 직무연수 신청 2027년 4월 홈페이지 안내, 3단계 질문 연습실(연수 참여 교사 전용)
 - [문의하기](https://edupluszone.com/ko-contact.html)
 
 ## Optional
 
 - HIGHER RAPPORT 3-Step Questioning Lab: a web app for practicing the three questions with AI feedback, including conversations with parents. Available to teachers taking part in PLUSZONE teacher training, who sign in with the email registered at the training (see https://edupluszone.com/training.html#lab).
 - [YouTube channel](https://www.youtube.com/@pluszoneedu)
+- 2027 대한민국 교육박람회(EDUCATION KOREA 2027, 2027년 1월 27~29일, 서울 코엑스 A·B홀) 참가 / 세미나: 2027년 1월 29일(금) 11:30, 『인성수학 인생수학』, 김재숙 선생님, Teacher's Academy(전시장 내)

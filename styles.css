@@ -1537,3 +1537,6 @@ html.pzl-lock{overflow:hidden}
 section.phx#philosophy{padding:60px 0 56px!important}
 .phx h1 em{white-space:nowrap}
 @media (max-width:860px){.phx-pill{padding:14px 24px}}
+.hx2-grow{margin:12px auto 0;font-size:clamp(16px,1.6vw,19px);font-weight:800;color:#2945BE;letter-spacing:-.2px;word-break:keep-all}
+.expo dl{grid-template-columns:84px 1fr}
+.expo-sm{display:block;margin-top:2px;font-size:13.5px;font-weight:500;opacity:.8}
