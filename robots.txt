@@ -1,4 +1,4 @@
-# PLUSZONE Education — all search engines and AI assistants are welcome to read this site.
+# PLUSZONE EDUSOLUTION — all search engines and AI assistants are welcome to read this site.
 User-agent: *
 Allow: /
 

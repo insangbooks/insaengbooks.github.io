@@ -1540,3 +1540,12 @@ section.phx#philosophy{padding:60px 0 56px!important}
 .hx2-grow{margin:12px auto 0;font-size:clamp(16px,1.6vw,19px);font-weight:800;color:#2945BE;letter-spacing:-.2px;word-break:keep-all}
 .expo dl{grid-template-columns:84px 1fr}
 .expo-sm{display:block;margin-top:2px;font-size:13.5px;font-weight:500;opacity:.8}
+/* STC chips (home hero) */
+.hx2-tag3.stc span b{color:#375CE5;font-weight:900}
+.hx2-tag3.stc .lb{background:#1E2A5A;color:#fff;font-weight:800;border-color:#1E2A5A}
+.phx-pill b i{font-style:normal;color:#375CE5}
+.phx-op{background:#fff;color:#375CE5;border:2px solid #C9D6FF;line-height:34px}
+@media (max-width:860px){.phx-op{transform:rotate(90deg);line-height:28px}}
+.src-book{display:block;margin-top:6px;font-size:.88em;color:#5C6273;font-weight:600}
+.hx2-tag3.stc span{gap:0}
+.hx2-tag3.stc span b{margin:0!important;padding:0!important}

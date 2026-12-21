@@ -1,4 +1,4 @@
-/* PLUSZONE Education — site menu (five groups) and footer sitemap.
+/* PLUSZONE EDUSOLUTION — site menu (five groups) and footer sitemap.
    One menu definition per language. Korean pages (lang="ko") get the Korean menu.
    Quarto's own navbar stays in the HTML as a fallback and is hidden once this script runs.
    To change a menu item, edit MENU below. Items with "until" disappear automatically after that date. */
@@ -7,13 +7,13 @@
     en: {
       home: "index.html",
       other: { label: "한국어", lang: "ko" },
-      cta: { title: "3-Step Questioning Lab", tag: "For training participants", sub: "For training participants", href: "training.html#lab" },
-      lab: { h: "HIGHER RAPPORT 3-Step Questioning Lab", p: "The 3-Step Questioning Lab is available to teachers taking part in PLUSZONE teacher training. Please contact us for training dates and how to join.", a: "Ask about training", ah: "contact.html", b: "Try the Cheolsu dialogue", bh: "try.html", x: "Close" },
+      cta: { title: "STC 3-Step Questioning Lab", tag: "For training participants", sub: "For training participants", href: "training.html#lab" },
+      lab: { h: "STC 3-Step Questioning Lab", p: "The STC 3-Step Questioning Lab is available to teachers taking part in PLUSZONE teacher training. Please contact us for training dates and how to join.", a: "Ask about training", ah: "contact.html", b: "Try the Cheolsu dialogue", bh: "try.html", x: "Close" },
       groups: [
         { key: "method", label: "The Method", href: "approach.html", pages: ["approach.html"], items: [
           { t: "Coordinate Plane of Consciousness", d: "Plus · Minus Zones", h: "approach.html#plane" },
           { t: "Three Solutions", d: "Higher Growth · Higher Rapport · 3-Step", h: "approach.html#higher-growth" },
-          { t: "3-Step Questioning Method", d: "The three questions, step by step", h: "approach.html#questioning" } ] },
+          { t: "STC 3-Step Questioning Method", d: "The three questions, step by step", h: "approach.html#questioning" } ] },
         { key: "cases", label: "Classroom Cases", href: "stories.html", pages: ["stories.html"], items: [
           { t: "Student Videos", d: "Short real-case videos", h: "stories.html#videos" },
           { t: "How Students Changed", d: "Value-centered character education", h: "stories.html#growth" },
@@ -28,7 +28,7 @@
         { key: "training", label: "Training", href: "training.html", pages: ["training.html"], items: [
           { t: "Core Course", h: "training.html#course1" },
           { t: "Advanced Course", h: "training.html#course2" },
-          { t: "3-Step Questioning Lab", h: "training.html#lab" },
+          { t: "STC 3-Step Questioning Lab", h: "training.html#lab" },
           { t: "Teacher Voices", h: "training.html#voices" } ] }
       ],
       expo: { t: "EDUCATION KOREA 2027", d: "Jan. 27–29 · COEX Halls A & B, Seoul", h: "partners.html#expo", until: "2027-01-30T00:00:00+09:00", go: "Visit our booth →", d2: "Jan. 27–29, 2027 · COEX Halls A & B, Seoul" },
@@ -40,13 +40,13 @@
     ko: {
       home: "korean.html",
       other: { label: "English", lang: "en" },
-      cta: { title: "3단계 질문 연습실", tag: "연수 참여 선생님 전용", sub: "연수 참여 선생님 전용", href: "ko-training.html#lab" },
-      lab: { h: "3단계 질문 연습실", p: "3단계 질문 연습실은 플러스존 교사 연수에 참여하시는 선생님께서 활용하실 수 있습니다. 연수 일정과 참여 방법은 문의해 주세요.", a: "연수 문의하기", ah: "ko-contact.html", b: "철수 대화 체험하기", bh: "ko-try.html", x: "닫기" },
+      cta: { title: "STC 3단계 질문 연습실", tag: "연수 참여 선생님 전용", sub: "연수 참여 선생님 전용", href: "ko-training.html#lab" },
+      lab: { h: "STC 3단계 질문 연습실", p: "STC 3단계 질문 연습실은 플러스존 교사 연수에 참여하시는 선생님께서 활용하실 수 있습니다. 연수 일정과 참여 방법은 문의해 주세요.", a: "연수 문의하기", ah: "ko-contact.html", b: "철수 대화 체험하기", bh: "ko-try.html", x: "닫기" },
       groups: [
         { key: "method", label: "교육 방법", href: "ko-approach.html", pages: ["ko-approach.html"], items: [
           { t: "의식의 좌표평면", d: "플러스·마이너스 존", h: "ko-approach.html#plane" },
           { t: "세 가지 해법", d: "하이어 그로스 · 하이어 라포 · 3단계 질문법", h: "ko-approach.html#higher-growth" },
-          { t: "하이어라포 3단계 질문법", d: "세 가지 질문, 단계별로", h: "ko-approach.html#questioning" } ] },
+          { t: "STC 3단계 질문법", d: "세 가지 질문, 단계별로", h: "ko-approach.html#questioning" } ] },
         { key: "cases", label: "현장 사례", href: "ko-stories.html", pages: ["ko-stories.html"], items: [
           { t: "학생 변화 영상", d: "짧은 실제 사례 영상", h: "ko-stories.html#videos" },
           { t: "학생들의 변화", d: "가치중심 인성교육이 만든 변화", h: "ko-stories.html#growth" },
@@ -61,7 +61,7 @@
         { key: "training", label: "연수 안내", href: "ko-training.html", pages: ["ko-training.html"], items: [
           { t: "직무연수", h: "ko-training.html#course1" },
           { t: "자율연수", h: "ko-training.html#course2" },
-          { t: "3단계 질문 연습실", h: "ko-training.html#lab" },
+          { t: "STC 3단계 질문 연습실", h: "ko-training.html#lab" },
           { t: "연수 후기", h: "ko-training.html#voices" } ] }
       ],
       expo: { t: "2027 대한민국 교육박람회", d: "1월 27~29일 · 서울 코엑스 A·B홀", h: "ko-partners.html#expo", until: "2027-01-30T00:00:00+09:00", go: "부스 안내 →", d2: "2027년 1월 27~29일 · 서울 코엑스 A·B홀" },
@@ -118,7 +118,7 @@
     head.setAttribute("lang", L);
     head.innerHTML =
       '<div class="pzn-bar">' +
-        '<a class="pzn-brand" href="' + M.home + '" aria-label="PLUSZONE Education — ' + (L === "ko" ? "홈" : "Home") + '"><img class="pzn-logo" src="logo-mark.png" alt="" width="30" height="30"><span><b>PLUSZONE</b> Education</span></a>' +
+        '<a class="pzn-brand" href="' + M.home + '" aria-label="PLUSZONE EDUSOLUTION — ' + (L === "ko" ? "홈" : "Home") + '"><img class="pzn-logo" src="logo-mark.png" alt="" width="30" height="30"><span><b>PLUSZONE</b> EDUSOLUTION</span></a>' +
         '<nav class="pzn-groups" aria-label="' + M.ui.nav + '">' +
           M.groups.map(function (g) {
             return '<button type="button" class="pzn-g' + (g.key === ACT ? " is-cur" : "") + '" data-key="' + g.key + '" aria-expanded="false" aria-controls="pzn-panel">' + esc(g.label) + CARET + "</button>";
@@ -158,8 +158,8 @@
       top.innerHTML = "<b>" + esc(M.expo.t) + '</b><span class="d">' + esc(M.expo.d2) + "</span>";
       document.body.insertBefore(top, head);
     }
-    // the HIGHER RAPPORT 3-Step Questioning Lab web app opens in its own tab
-    // 3-Step Questioning Lab: no link to the app; show a notice for training participants
+    // the STC 3-Step Questioning Lab web app opens in its own tab
+    // STC 3-Step Questioning Lab: no link to the app; show a notice for training participants
     (function () {
       var dlg = null, last = null;
       function close() { if (!dlg) return; dlg.classList.remove("on"); document.documentElement.classList.remove("pzl-lock"); if (last) try { last.focus(); } catch (e) {} }
